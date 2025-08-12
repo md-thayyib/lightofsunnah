@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Sunnah Practices | സുന്നത്ത് അമലുകൾ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">
+                    <span class="logo-en">Daily Sunnah Guide</span>
+                    <span class="logo-ml">ദൈനംദിന സുന്നത്ത് ഗൈഡ്</span>
+                </h1>
+                <button class="lang-toggle" id="langToggle">
+                    <span class="lang-en">മലയാളം</span>
+                    <span class="lang-ml">English</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#tahajjud" class="nav-link">
+                    <span class="nav-en">🌙 Tahajjud</span>
+                    <span class="nav-ml">🌙 തഹജ്ജുദ്</span>
+                </a></li>
+                <li><a href="#fajr" class="nav-link">
+                    <span class="nav-en">🌅 Fajr</span>
+                    <span class="nav-ml">🌅 ഫജർ</span>
+                </a></li>
+                <li><a href="#dhuhr" class="nav-link">
+                    <span class="nav-en">☀️ Dhuhr</span>
+                    <span class="nav-ml">☀️ ദുഹർ</span>
+                </a></li>
+                <li><a href="#asr" class="nav-link">
+                    <span class="nav-en">🌤️ Asr</span>
+                    <span class="nav-ml">🌤️ അസർ</span>
+                </a></li>
+                <li><a href="#maghrib" class="nav-link">
+                    <span class="nav-en">🌇 Maghrib</span>
+                    <span class="nav-ml">🌇 മഗ്രിബ്</span>
+                </a></li>
+                <li><a href="#isha" class="nav-link">
+                    <span class="nav-en">🌃 Isha</span>
+                    <span class="nav-ml">🌃 ഇശാ</span>
+                </a></li>
+                <li><a href="#friday" class="nav-link">
+                    <span class="nav-en">🕌 Friday</span>
+                    <span class="nav-ml">🕌 വെള്ളി</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main">
+        <div class="container">
+            <!-- Quick Guide -->
+            <section class="quick-guide">
+                <h2 class="section-title">
+                    <span class="title-en">Daily Prayer Schedule</span>
+                    <span class="title-ml">ദൈനംദിന നമസ്കാര ക്രമം</span>
+                </h2>
+                <div class="prayer-timeline">
+                    <div class="timeline-item">
+                        <div class="time-icon">🌙</div>
+                        <div class="time-content">
+                            <h4><span class="text-en">Night</span><span class="text-ml">രാത്രി</span></h4>
+                            <p><span class="text-en">Tahajjud (Last 1/3 of night)</span><span class="text-ml">തഹജ്ജുദ് (രാത്രിയുടെ അവസാന മൂന്നിലൊന്ന്)</span></p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time-icon">🌅</div>
+                        <div class="time-content">
+                            <h4><span class="text-en">Dawn</span><span class="text-ml">പ്രഭാതം</span></h4>
+                            <p><span class="text-en">Fajr + Morning Adhkar</span><span class="text-ml">ഫജർ + പ്രഭാത അദ്കാർ</span></p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time-icon">☀️</div>
+                        <div class="time-content">
+                            <h4><span class="text-en">Midday</span><span class="text-ml">മധ്യാഹ്നം</span></h4>
+                            <p><span class="text-en">Duha + Dhuhr</span><span class="text-ml">ദുഹാ + ദുഹർ</span></p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time-icon">🌤️</div>
+                        <div class="time-content">
+                            <h4><span class="text-en">Afternoon</span><span class="text-ml">ഉച്ചകഴിഞ്ഞ്</span></h4>
+                            <p><span class="text-en">Asr + Adhkar</span><span class="text-ml">അസർ + അദ്കാർ</span></p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time-icon">🌇</div>
+                        <div class="time-content">
+                            <h4><span class="text-en">Sunset</span><span class="text-ml">സൂര്യാസ്തമയം</span></h4>
+                            <p><span class="text-en">Maghrib + Evening Adhkar</span><span class="text-ml">മഗ്രിബ് + സന്ധ്യാ അദ്കാർ</span></p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time-icon">🌃</div>
+                        <div class="time-content">
+                            <h4><span class="text-en">Night</span><span class="text-ml">രാത്രി</span></h4>
+                            <p><span class="text-en">Isha + Sleep Adhkar</span><span class="text-ml">ഇശാ + ഉറക്ക അദ്കാർ</span></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tahajjud Section -->
+            <section id="tahajjud" class="section">
+                <h2 class="section-title">
+                    <span class="title-en">🌙 Tahajjud Prayer</span>
+                    <span class="title-ml">🌙 തഹജ്ജുദ് നമസ്കാരം</span>
+                </h2>
+
+                <div class="practice-card">
+                    <div class="timing-badge">
+                        <span class="text-en">⏰ Last third of night (before Fajr)</span>
+                        <span class="text-ml">⏰ രാത്രിയുടെ അവസാന മൂന്നിലൊന്ന് (ഫജറിന് മുമ്പ്)</span>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">Upon Waking for Tahajjud</span>
+                        <span class="title-ml">തഹജ്ജുദിന് ഉണരുമ്പോൾ</span>
+                    </h3>
+                    
+                    <div class="dua">
+                        <p class="arabic">الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ</p>
+                        <p class="transliteration">Alhamdulillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur</p>
+                        <p class="translation">
+                            <span class="trans-en">Praise be to Allah who gave us life after death, and unto Him is the resurrection.</span>
+                            <span class="trans-ml">മരണത്തിനുശേഷം ഞങ്ങൾക്ക് ജീവൻ നൽകിയ അല്ലാഹുവിന് സ്തുതി. അവനിലേക്കാണ് പുനരുത്ഥാനം.</span>
+                        </p>
+                    </div>
+
+                    <h4 class="sub-title">
+                        <span class="title-en">How to Perform Tahajjud</span>
+                        <span class="title-ml">തഹജ്ജുദ് എങ്ങനെ നമസ്കരിക്കാം</span>
+                    </h4>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Make Wudu and face Qibla</span>
+                                    <span class="text-ml">വുദു ചെയ്ത് ഖിബ്ലയിലേക്ക് തിരിയുക</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Minimum 2 Rakah, maximum 8 Rakah (pray 2 by 2)</span>
+                                    <span class="text-ml">കുറഞ്ഞത് 2 റക്അത്, കൂടിയത് 8 റക്അത് (2-2 ആയി നമസ്കരിക്കുക)</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Recite longer Surahs and make lengthy Dua</span>
+                                    <span class="text-ml">നീണ്ട സൂറകൾ ചൊല്ലുകയും ദീർഘമായ ദുആ ചെയ്യുകയും ചെയ്യുക</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="hadith-toggle">
+                        <span class="hadith-en">📖 Hadith Reference</span>
+                        <span class="hadith-ml">📖 ഹദീസ് റഫറൻസ്</span>
+                    </button>
+                    <div class="hadith-ref hidden">
+                        <p class="ref-text">
+                            <span class="ref-en">Sahih Muslim 746: "The best prayer after the obligatory prayers is the night prayer."</span>
+                            <span class="ref-ml">സഹീഹ് മുസ്ലിം 746: "ഫർദ് നമസ്കാരങ്ങൾക്ക് ശേഷം ഏറ്റവും നല്ല നമസ്കാരം രാത്രി നമസ്കാരമാണ്."</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fajr Section -->
+            <section id="fajr" class="section">
+                <h2 class="section-title">
+                    <span class="title-en">🌅 Fajr Prayer & Morning Practices</span>
+                    <span class="title-ml">🌅 ഫജർ നമസ്കാരവും പ്രഭാത അമലുകളും</span>
+                </h2>
+
+                <div class="practice-card">
+                    <div class="timing-badge">
+                        <span class="text-en">⏰ From dawn until sunrise</span>
+                        <span class="text-ml">⏰ പ്രഭാതം മുതൽ സൂര്യോദയം വരെ</span>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">Before Fajr Prayer</span>
+                        <span class="title-ml">ഫജർ നമസ്കാരത്തിന് മുമ്പ്</span>
+                    </h3>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Perform 2 Rakah Sunnah (highly recommended)</span>
+                                    <span class="text-ml">2 റക്അത് സുന്നത് നമസ്കരിക്കുക (വളരെ പ്രധാനം)</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Recite short Surahs in Sunnah prayer</span>
+                                    <span class="text-ml">സുന്നത് നമസ്കാരത്തിൽ ചെറിയ സൂറകൾ ചൊല്ലുക</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">After Fajr Prayer</span>
+                        <span class="title-ml">ഫജർ നമസ്കാരത്തിന് ശേഷം</span>
+                    </h3>
+
+                    <div class="dua">
+                        <h4 class="dua-title">
+                            <span class="title-en">Morning Adhkar</span>
+                            <span class="title-ml">പ്രഭാത അദ്കാർ</span>
+                        </h4>
+                        <p class="arabic">أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ</p>
+                        <p class="transliteration">Asbahna wa asbahal-mulku lillah, walhamdu lillah</p>
+                        <p class="translation">
+                            <span class="trans-en">We have entered the morning and the kingdom belongs to Allah, and praise be to Allah.</span>
+                            <span class="trans-ml">ഞങ്ങൾ പ്രഭാതത്തിൽ എത്തി, രാജ്യം അല്ലാഹുവിന്റേതാണ്, അല്ലാഹുവിന് സ്തുതി.</span>
+                        </p>
+                    </div>
+
+                    <div class="dua">
+                        <p class="arabic">اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ</p>
+                        <p class="transliteration">Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nushur</p>
+                        <p class="translation">
+                            <span class="trans-en">O Allah, by You we enter the morning, by You we enter the evening, by You we live, by You we die, and to You is the resurrection.</span>
+                            <span class="trans-ml">അല്ലാഹുവേ, നിന്നാൽ ഞങ്ങൾ പ്രഭാതത്തിൽ എത്തുന്നു, നിന്നാൽ സന്ധ്യയിൽ എത്തുന്നു, നിന്നാൽ ജീവിക്കുന്നു, നിന്നാൽ മരിക്കുന്നു, നിങ്കലേക്കാണ് പുനരുത്ഥാനം.</span>
+                        </p>
+                    </div>
+
+                    <button class="hadith-toggle">
+                        <span class="hadith-en">📖 Hadith Reference</span>
+                        <span class="hadith-ml">📖 ഹദീസ് റഫറൻസ്</span>
+                    </button>
+                    <div class="hadith-ref hidden">
+                        <p class="ref-text">
+                            <span class="ref-en">Sahih Bukhari 1169: "The two Rakah before Fajr are better than this world and all it contains."</span>
+                            <span class="ref-ml">സഹീഹ് ബുഖാരി 1169: "ഫജറിന് മുമ്പുള്ള രണ്ട് റക്അത് ഈ ലോകത്തേക്കാളും അതിലുള്ള എല്ലാറ്റിനേക്കാളും നല്ലതാണ്."</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dhuhr Section -->
+            <section id="dhuhr" class="section">
+                <h2 class="section-title">
+                    <span class="title-en">☀️ Dhuhr Prayer & Duha</span>
+                    <span class="title-ml">☀️ ദുഹർ നമസ്കാരവും ദുഹാ</span>
+                </h2>
+
+                <div class="practice-card">
+                    <h3 class="practice-title">
+                        <span class="title-en">Duha Prayer (Morning)</span>
+                        <span class="title-ml">ദുഹാ നമസ്കാരം (പ്രഭാതം)</span>
+                    </h3>
+                    
+                    <div class="timing-badge">
+                        <span class="text-en">⏰ 20 minutes after sunrise until before Dhuhr</span>
+                        <span class="text-ml">⏰ സൂര്യോദയത്തിന് 20 മിനിറ്റ് ശേഷം മുതൽ ദുഹർ വരെ</span>
+                    </div>
+
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Minimum 2 Rakah, maximum 8 Rakah</span>
+                                    <span class="text-ml">കുറഞ്ഞത് 2 റക്അത്, കൂടിയത് 8 റക്അത്</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Best time is when the sun is high and hot</span>
+                                    <span class="text-ml">സൂര്യൻ ഉയർന്ന് ചൂടുള്ള സമയമാണ് ഏറ്റവും നല്ലത്</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">Before Dhuhr Prayer</span>
+                        <span class="title-ml">ദുഹർ നമസ്കാരത്തിന് മുമ്പ്</span>
+                    </h3>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Perform 4 Rakah Sunnah</span>
+                                    <span class="text-ml">4 റക്അത് സുന്നത് നമസ്കരിക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">After Dhuhr Prayer</span>
+                        <span class="title-ml">ദുഹർ നമസ്കാരത്തിന് ശേഷം</span>
+                    </h3>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Perform 2 Rakah Sunnah</span>
+                                    <span class="text-ml">2 റക്അത് സുന്നത് നമസ്കരിക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="hadith-toggle">
+                        <span class="hadith-en">📖 Hadith Reference</span>
+                        <span class="hadith-ml">📖 ഹദീസ് റഫറൻസ്</span>
+                    </button>
+                    <div class="hadith-ref hidden">
+                        <p class="ref-text">
+                            <span class="ref-en">Sahih Muslim 719: "Whoever prays Duha regularly, his sins will be forgiven even if they are like the foam of the sea."</span>
+                            <span class="ref-ml">സഹീഹ് മുസ്ലിം 719: "ദുഹാ നിത്യം നമസ്കരിക്കുന്നവന്റെ പാപങ്ങൾ കടലിലെ നുരപോലെ ആയാലും മാപ്പാക്കപ്പെടും."</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Asr Section -->
+            <section id="asr" class="section">
+                <h2 class="section-title">
+                    <span class="title-en">🌤️ Asr Prayer & Afternoon Practices</span>
+                    <span class="title-ml">🌤️ അസർ നമസ്കാരവും ഉച്ചകഴിഞ്ഞുള്ള അമലുകൾ</span>
+                </h2>
+
+                <div class="practice-card">
+                    <div class="timing-badge">
+                        <span class="text-en">⏰ From afternoon until sunset</span>
+                        <span class="text-ml">⏰ ഉച്ചകഴിഞ്ഞ് മുതൽ സൂര്യാസ്തമയം വരെ</span>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">Before Asr Prayer</span>
+                        <span class="title-ml">അസർ നമസ്കാരത്തിന് മുമ്പ്</span>
+                    </h3>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Perform 4 Rakah Sunnah (optional but recommended)</span>
+                                    <span class="text-ml">4 റക്അത് സുന്നത് നമസ്കരിക്കുക (ഐച്ഛികം എന്നാൽ ശുപാർശിക്കുന്നു)</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">After Asr Prayer</span>
+                        <span class="title-ml">അസർ നമസ്കാരത്തിന് ശേഷം</span>
+                    </h3>
+
+                    <div class="dua">
+                        <h4 class="dua-title">
+                            <span class="title-en">Afternoon Dhikr</span>
+                            <span class="title-ml">ഉച്ചകഴിഞ്ഞുള്ള ദിക്ർ</span>
+                        </h4>
+                        <p class="arabic">لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ</p>
+                        <p class="transliteration">La ilaha illa Allah wahdahu la shareeka lah, lahul-mulku wa lahul-hamd, wa huwa ala kulli shay'in qadeer</p>
+                        <p class="translation">
+                            <span class="trans-en">There is no deity except Allah alone, with no partner. His is the dominion and His is the praise, and He is able to do all things.</span>
+                            <span class="trans-ml">അല്ലാഹു ഒന്നല്ലാതെ ആരാധ്യനില്ല, അവന് പങ്കാളിയില്ല. അവനാണ് രാജ്യം, അവനാണ് സ്തുതി, അവൻ എല്ലാറ്റിനും കഴിവുള്ളവനാണ്.</span>
+                        </p>
+                        <p class="count">
+                            <span class="text-en">(Recite 100 times)</span>
+                            <span class="text-ml">(100 തവണ ചൊല്ലുക)</span>
+                        </p>
+                    </div>
+
+                    <div class="note">
+                        <p class="note-text">
+                            <span class="note-en">⚠️ No voluntary prayers after Asr until Maghrib</span>
+                            <span class="note-ml">⚠️ അസറിന് ശേഷം മഗ്രിബ് വരെ നഫ്ൽ നമസ്കാരമില്ല</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Maghrib Section -->
+            <section id="maghrib" class="section">
+                <h2 class="section-title">
+                    <span class="title-en">🌇 Maghrib Prayer & Evening Practices</span>
+                    <span class="title-ml">🌇 മഗ്രിബ് നമസ്കാരവും സന്ധ്യാ അമലുകൾ</span>
+                </h2>
+
+                <div class="practice-card">
+                    <div class="timing-badge">
+                        <span class="text-en">⏰ Immediately after sunset</span>
+                        <span class="text-ml">⏰ സൂര്യാസ്തമയത്തിന് ഉടനെ</span>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">Before Maghrib Prayer</span>
+                        <span class="title-ml">മഗ്രിബ് നമസ്കാരത്തിന് മുമ്പ്</span>
+                    </h3>
+
+                    <div class="dua">
+                        <h4 class="dua-title">
+                            <span class="title-en">At Sunset</span>
+                            <span class="title-ml">സൂര്യാസ്തമയത്തിൽ</span>
+                        </h4>
+                        <p class="arabic">اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ</p>
+                        <p class="transliteration">Allahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu, wa ilaykal-maseer</p>
+                        <p class="translation">
+                            <span class="trans-en">O Allah, by You we enter the evening, by You we enter the morning, by You we live, by You we die, and to You is our return.</span>
+                            <span class="trans-ml">അല്ലാഹുവേ, നിന്നാൽ ഞങ്ങൾ സന്ധ്യയിൽ എത്തുന്നു, നിന്നാൽ പ്രഭാതത്തിൽ എത്തുന്നു, നിന്നാൽ ജീവിക്കുന്നു, നിന്നാൽ മരിക്കുന്നു, നിങ്കലേക്കാണ് മടക്കം.</span>
+                        </p>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">After Maghrib Prayer</span>
+                        <span class="title-ml">മഗ്രിബ് നമസ്കാരത്തിന് ശേഷം</span>
+                    </h3>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Perform 2 Rakah Sunnah</span>
+                                    <span class="text-ml">2 റക്അത് സുന്നത് നമസ്കരിക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Break fast if fasting</span>
+                                    <span class="text-ml">നോമ്പുണ്ടെങ്കിൽ നോമ്പ് തുറക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dua">
+                        <h4 class="dua-title">
+                            <span class="title-en">Evening Adhkar</span>
+                            <span class="title-ml">സന്ധ്യാ അദ്കാർ</span>
+                        </h4>
+                        <p class="arabic">أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ</p>
+                        <p class="transliteration">A'udhu billahi minash-shaytanir-rajeem</p>
+                        <p class="translation">
+                            <span class="trans-en">I seek refuge in Allah from Satan the accursed.</span>
+                            <span class="trans-ml">ശപിക്കപ്പെട്ട ശൈത്താനിൽ നിന്ന് അല്ലാഹുവിൽ അഭയം തേടുന്നു.</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Isha Section -->
+            <section id="isha" class="section">
+                <h2 class="section-title">
+                    <span class="title-en">🌃 Isha Prayer & Night Practices</span>
+                    <span class="title-ml">🌃 ഇശാ നമസ്കാരവും രാത്രി അമലുകൾ</span>
+                </h2>
+
+                <div class="practice-card">
+                    <div class="timing-badge">
+                        <span class="text-en">⏰ After twilight disappears</span>
+                        <span class="text-ml">⏰ സന്ധ്യാപ്രകാശം അസ്തമിച്ചതിന് ശേഷം</span>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">After Isha Prayer</span>
+                        <span class="title-ml">ഇശാ നമസ്കാരത്തിന് ശേഷം</span>
+                    </h3>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Perform 2 Rakah Sunnah</span>
+                                    <span class="text-ml">2 റക്അത് സുന്നത് നമസ്കരിക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Perform Witr prayer (1 or 3 Rakah)</span>
+                                    <span class="text-ml">വിത്ർ നമസ്കാരം നമസ്കരിക്കുക (1 അല്ലെങ്കിൽ 3 റക്അത്)</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">Before Going to Bed</span>
+                        <span class="title-ml">ഉറങ്ങാൻ പോകുന്നതിന് മുമ്പ്</span>
+                    </h3>
+
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Perform Wudu before sleep</span>
+                                    <span class="text-ml">ഉറങ്ങുന്നതിന് മുമ്പ് വുദു ചെയ്യുക</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Sleep on your right side</span>
+                                    <span class="text-ml">വലതുവശത്ത് കിടന്ന് ഉറങ്ങുക</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Place right hand under right cheek</span>
+                                    <span class="text-ml">വലത് കൈ വലത് കവിളിനടിയിൽ വെക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dua">
+                        <h4 class="dua-title">
+                            <span class="title-en">Sleep Supplication</span>
+                            <span class="title-ml">ഉറക്ക ദുആ</span>
+                        </h4>
+                        <p class="arabic">بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا</p>
+                        <p class="transliteration">Bismika Allahumma amutu wa ahya</p>
+                        <p class="translation">
+                            <span class="trans-en">In Your name, O Allah, I die and I live.</span>
+                            <span class="trans-ml">അല്ലാഹുവേ, നിന്റെ നാമത്തിൽ ഞാൻ മരിക്കുകയും ജീവിക്കുകയും ചെയ്യുന്നു.</span>
+                        </p>
+                    </div>
+
+                    <div class="dua">
+                        <h4 class="dua-title">
+                            <span class="title-en">Recite before sleep</span>
+                            <span class="title-ml">ഉറങ്ങുന്നതിന് മുമ്പ് ചൊല്ലുക</span>
+                        </h4>
+                        <p class="instruction">
+                            <span class="text-en">• Ayat al-Kursi (Quran 2:255)<br>• Surah Al-Ikhlas (3 times)<br>• Surah Al-Falaq (3 times)<br>• Surah An-Nas (3 times)</span>
+                            <span class="text-ml">• ആയത്തുൽ കുർസി (ഖുർആൻ 2:255)<br>• സൂറത്തുൽ ഇഖ്ലാസ് (3 തവണ)<br>• സൂറത്തുൽ ഫലഖ് (3 തവണ)<br>• സൂറത്തുൻ നാസ് (3 തവണ)</span>
+                        </p>
+                    </div>
+
+                    <button class="hadith-toggle">
+                        <span class="hadith-en">📖 Hadith Reference</span>
+                        <span class="hadith-ml">📖 ഹദീസ് റഫറൻസ്</span>
+                    </button>
+                    <div class="hadith-ref hidden">
+                        <p class="ref-text">
+                            <span class="ref-en">Sahih Bukhari 247: "When you go to bed, perform ablution as you do for prayer, then lie down on your right side."</span>
+                            <span class="ref-ml">സഹീഹ് ബുഖാരി 247: "ഉറങ്ങാൻ പോകുമ്പോൾ നമസ്കാരത്തിന് ചെയ്യുന്നതുപോലെ വുദു ചെയ്ത് വലതുവശത്ത് കിടക്കുക."</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Friday Section -->
+            <section id="friday" class="section">
+                <h2 class="section-title">
+                    <span class="title-en">🕌 Friday Special Practices</span>
+                    <span class="title-ml">🕌 വെള്ളിയാഴ്ച പ്രത്യേക അമലുകൾ</span>
+                </h2>
+
+                <div class="practice-card">
+                    <h3 class="practice-title">
+                        <span class="title-en">Friday Preparations</span>
+                        <span class="title-ml">വെള്ളിയാഴ്ച തയ്യാറെടുപ്പുകൾ</span>
+                    </h3>
+                    
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Take Ghusl (full body wash)</span>
+                                    <span class="text-ml">ഗുസ്ൽ ചെയ്യുക (പൂർണ്ണ കുളി)</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Wear clean, preferably white clothes</span>
+                                    <span class="text-ml">വൃത്തിയുള്ള, വെള്ള വസ്ത്രം ധരിക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Apply perfume/fragrance</span>
+                                    <span class="text-ml">സുഗന്ധം ഉപയോഗിക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Go early to Jummah prayer</span>
+                                    <span class="text-ml">ജുമുആ നമസ്കാരത്തിന് നേരത്തെ പോകുക</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="practice-title">
+                        <span class="title-en">Friday Special Acts</span>
+                        <span class="title-ml">വെള്ളിയാഴ്ച പ്രത്യേക അമലുകൾ</span>
+                    </h3>
+
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Recite Surah Al-Kahf</span>
+                                    <span class="text-ml">സൂറത്തുൽ കഹ്ഫ് ചൊല്ലുക</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <p class="instruction">
+                                    <span class="text-en">Send abundant Salawat on Prophet (ﷺ)</span>
+                                    <span class="text-ml">നബി (സ) യുടെ മേൽ കൂടുതൽ സലവാത് അയക്കുക</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dua">
+                        <h4 class="dua-title">
+                            <span class="title-en">Salawat on Prophet</span>
+                            <span class="title-ml">നബിയുടെ മേൽ സലവാത്</span>
+                        </h4>
+                        <p class="arabic">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
+                        <p class="transliteration">Allahumma salli ala Muhammad wa ala ali Muhammad kama sallayta ala Ibrahim wa ala ali Ibrahim innaka hameedun majeed</p>
+                        <p class="translation">
+                            <span class="trans-en">O Allah, send prayers upon Muhammad and the family of Muhammad as You sent prayers upon Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious.</span>
+                            <span class="trans-ml">അല്ലാഹുവേ, ഇബ്രാഹീമിന്റെയും ഇബ്രാഹീമിന്റെ കുടുംബത്തിന്റെയും മേൽ അനുഗ്രഹം അയച്ചതുപോലെ മുഹമ്മദിന്റെയും മുഹമ്മദിന്റെ കുടുംബത്തിന്റെയും മേൽ അനുഗ്രഹം അയക്കേണമേ. നീ സ്തുത്യനും മഹത്വമുള്ളവനുമാണ്.</span>
+                        </p>
+                    </div>
+
+                    <button class="hadith-toggle">
+                        <span class="hadith-en">📖 Hadith Reference</span>
+                        <span class="hadith-ml">📖 ഹദീസ് റഫറൻസ്</span>
+                    </button>
+                    <div class="hadith-ref hidden">
+                        <p class="ref-text">
+                            <span class="ref-en">Sahih Bukhari 879: "Whoever reads Surah Al-Kahf on Friday, light will shine for him between the two Fridays."</span>
+                            <span class="ref-ml">സഹീഹ് ബുഖാരി 879: "വെള്ളിയാഴ്ച സൂറത്തുൽ കഹ്ഫ് വായിക്കുന്നവന് രണ്ട് വെള്ളിയാഴ്ചകൾക്കിടയിൽ പ്രകാശം പ്രകാശിക്കും."</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                <span class="footer-en">May Allah accept our efforts and guide us to follow the Sunnah consistently</span>
+                <span class="footer-ml">അല്ലാഹു ഞങ്ങളുടെ ശ്രമങ്ങൾ സ്വീകരിക്കുകയും സുന്നത്ത് സ്ഥിരമായി പിന്തുടരാൻ ഞങ്ങളെ നയിക്കുകയും ചെയ്യട്ടെ</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
